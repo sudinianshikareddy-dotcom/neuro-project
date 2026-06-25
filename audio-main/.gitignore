@@ -1,0 +1,37 @@
+# Datasets and Media
+very_large_data/
+*.zip
+*.tar.gz
+*.mp4
+*.wav
+images.npy
+labels.npy
+images_test.npy
+labels_test.npy
+images_seq.npy
+labels_seq.npy
+images_test_seq.npy
+labels_test_seq.npy
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Cache and logs
+__pycache__/
+*.pyc
+logs/
+.DS_Store
+*.png
+
+# Models
+models/
+*.h5
+*.keras
+*.hdf5
+*-config.npy
+*-architecture.json
+
+# Local scripts
+format_dataset.py

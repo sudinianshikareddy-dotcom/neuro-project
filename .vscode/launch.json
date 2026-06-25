@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Train Audio Model",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/audio-main/train_net.py",
+            "cwd": "${workspaceFolder}/audio-main",
+            "console": "integratedTerminal",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "justMyCode": true
+        },
+        {
+            "name": "Predict Single File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/audio-main/predict_single.py",
+            "args": ["../dataset/AUTISM/f1.wav"],
+            "cwd": "${workspaceFolder}/audio-main",
+            "console": "integratedTerminal",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "justMyCode": true
+        },
+        {
+            "name": "Batch Prediction",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/audio-main/prediction.py",
+            "cwd": "${workspaceFolder}/audio-main",
+            "console": "integratedTerminal",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "justMyCode": true
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+# Environments
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+.npm/
+
+# Data and Models
+very_large_data/
+models/
+autism_data_anonymized/
+reports/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Extra huge folders
+dataset/
+autism_data_anonymized - Copy/
+*.mp4
+*.avi
+*.npy
+
